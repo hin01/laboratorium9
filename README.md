@@ -1,1 +1,2 @@
-LINIA KONFLIKTOWA – main
+LINIA KONFLIKTOWA – feature2
+>>>>>>> feature2
